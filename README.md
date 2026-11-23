@@ -81,22 +81,16 @@ SupportMind AI uses four specialized AI agents working together through a coordi
 flowchart TD
     A[Customer Query] --> B[Customer Agent]
     B --> C[Memory Agent]
-
     C --> D[(SQLite Customer History and Shared Knowledge)]
     C --> M[Meko MCP Context Retrieval]
-
     D --> E[Resolution Agent]
     M --> E
-
     E --> F[Review Agent]
     F --> G[Support Ticket]
     G --> H{Human Review}
-
     H -->|Approve| I[Verified Local Shared Knowledge]
     H -->|Reject| J[Rejected Ticket]
-
     I --> C
-
     G -.-> K[Meko Knowledge Sync]
     K -.-> L[External Knowledge Datapack]
 ```
