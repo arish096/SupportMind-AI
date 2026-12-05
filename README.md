@@ -189,34 +189,34 @@ Explore the SupportMind AI workspace and its customer support operations.
 
 ### 01. Overview Dashboard
 
-\<p align="center">   \<img src="docs/screenshots/overview\.png" alt="SupportMind AI Overview Dashboard" width="100%"> \</p>
+\<p align="center">   \<img src="docs/overview.png" alt="SupportMind AI Overview Dashboard" width="100%"> \</p>
 
 The overview dashboard provides a central view of support activity, ticket statistics, recurring issues, response-time metrics, and the four-agent network.
 
 ### 02. AI Support Chat
 
-\<p align="center">   \<img src="docs/screenshots/ai-support-chat.png" alt="SupportMind AI Chat and Agent Workflow" width="100%"> \</p>
+\<p align="center">   \<img src="docs/ai-support-chat.png" alt="SupportMind AI Chat and Agent Workflow" width="100%"> \</p>
 
 Interact with the coordinated AI support system and observe how the four agents contribute to a reviewed response.
 
 ### 03. Ticket Management
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/tickets.png" alt="SupportMind AI Ticket Management" width="100%">
+&#x20; \<img src="docs/tickets.png" alt="SupportMind AI Ticket Management" width="100%">
 \</p>
 
 Review support tickets, monitor their status, and approve or reject pending AI-generated resolutions.
 
 ### 04. Analytics Dashboard
 
-\<p align="center">   \<img src="docs/screenshots/analytics.png" alt="SupportMind AI Analytics Dashboard" width="100%"> \</p>
+\<p align="center">   \<img src="docs/analytics.png" alt="SupportMind AI Analytics Dashboard" width="100%"> \</p>
 
 Monitor ticket statistics, approved resolutions, recurring issues, response-time metrics, and agent workflow status.
 
 ### 05. Workspace Settings
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/settings.png" alt="SupportMind AI Workspace Settings" width="100%">
+&#x20; \<img src="docs/settings.png" alt="SupportMind AI Workspace Settings" width="100%">
 \</p>
 
 Manage profile information, notifications, AI response review preferences, and workspace settings.
