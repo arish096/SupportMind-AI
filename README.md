@@ -6,74 +6,78 @@
 
 SupportMind AI is an intelligent multi-agent customer support platform that coordinates specialized AI agents to understand customer issues, retrieve relevant knowledge, generate resolutions, and improve support consistency through human-supervised review.
 
-\<p align="center">
-&#x20; \<a href="[https://youtu.be/R-caZrOiK9U](https://youtu.be/R-caZrOiK9U)">
-&#x20;   \<img src="[https://img.youtube.com/vi/R-caZrOiK9U/maxresdefault.jpg](https://img.youtube.com/vi/R-caZrOiK9U/maxresdefault.jpg)" alt="SupportMind AI - Project Demo" width="90%">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://youtu.be/R-caZrOiK9U">
+    <img src="https://img.youtube.com/vi/R-caZrOiK9U/maxresdefault.jpg" alt="SupportMind AI — Project Demo" width="90%">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<b>▶ Watch the Project Demo\</b>
-\</p>
+<p align="center">
+  ▶️ <a href="https://youtu.be/R-caZrOiK9U"><strong>Watch the Complete Project Demo</strong></a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Backend-blue?logo=python](https://img.shields.io/badge/Python-Backend-blue?logo=python)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi)" alt="FastAPI">
-&#x20; \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?logo=react](https://img.shields.io/badge/React-Frontend-61DAFB?logo=react)" alt="React">
-&#x20; \<img src="[https://img.shields.io/badge/Google_ADK-Multi--Agent-orange](https://img.shields.io/badge/Google_ADK-Multi--Agent-orange)" alt="Google ADK">
-&#x20; \<img src="[https://img.shields.io/badge/LiteLLM-LLM_Integration-purple](https://img.shields.io/badge/LiteLLM-LLM_Integration-purple)" alt="LiteLLM">
-&#x20; \<img src="[https://img.shields.io/badge/OpenRouter-AI_Models-black](https://img.shields.io/badge/OpenRouter-AI_Models-black)" alt="OpenRouter">
-&#x20; \<img src="[https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite)" alt="SQLite">
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Backend-blue?logo=python" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi" alt="FastAPI">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react" alt="React">
+  <img src="https://img.shields.io/badge/Vite-Frontend-646CFF?logo=vite" alt="Vite">
+  <img src="https://img.shields.io/badge/Google_ADK-Multi--Agent-orange" alt="Google ADK">
+  <img src="https://img.shields.io/badge/LiteLLM-LLM_Integration-purple" alt="LiteLLM">
+  <img src="https://img.shields.io/badge/OpenRouter-AI_Models-black" alt="OpenRouter">
+  <img src="https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite" alt="SQLite">
+  <img src="https://img.shields.io/badge/MCP-Integration-blueviolet" alt="MCP">
+</p>
 
 ---
 
 ## 📌 Overview
 
-Customer support teams frequently encounter similar problems, but previous solutions and customer context are often difficult to reuse.
+Traditional customer support systems often struggle with repeated issues, fragmented customer history, inconsistent responses, and limited knowledge reuse.
 
-**SupportMind AI** addresses this challenge through a coordinated team of four specialized AI agents, persistent customer history, shared knowledge, and a human-in-the-loop review process.
+**SupportMind AI** addresses these challenges through a coordinated network of four specialized AI agents, persistent customer memory, shared knowledge, and a human-in-the-loop review process.
 
-Instead of treating every customer request as an isolated problem, SupportMind AI uses available context and previously approved knowledge to help generate more consistent support resolutions.
+Rather than treating every support request as an isolated problem, the platform uses available customer context and previously approved knowledge to help generate more consistent resolutions.
 
-### 🎯 Core Objectives
+### 🎯 Project Objectives
 
 - Reduce repetitive support investigation.
 - Reuse previously approved resolutions.
 - Maintain customer-specific support history.
 - Coordinate specialized AI agents.
-- Introduce human oversight into AI-generated resolutions.
-- Improve visibility into support activity and recurring issues.
+- Introduce human oversight into AI-generated responses.
+- Improve visibility into support operations and recurring issues.
 
 ---
 
-## 🚨 The Problem
+## 🚨 Problem Statement
 
-Traditional customer support workflows can face several challenges:
+Customer support teams frequently encounter:
 
-- Repeated customer issues require similar investigation.
-- Previous solutions are difficult to discover and reuse.
-- Customer information and support knowledge can become fragmented.
-- Responses may vary between support interactions.
-- Support teams need better visibility into recurring issues.
-- AI-generated responses require appropriate human oversight.
+- Repeated customer problems requiring similar investigations.
+- Difficulty discovering and reusing previous solutions.
+- Fragmented customer information and support knowledge.
+- Inconsistent responses across support interactions.
+- Limited visibility into recurring issues.
+- The need to review AI-generated responses before trusting them.
 
-## 💡 The Solution
+## 💡 Our Solution
 
-SupportMind AI brings customer understanding, memory retrieval, resolution generation, and response evaluation into one coordinated workflow.
+SupportMind AI combines customer understanding, memory retrieval, resolution generation, and response evaluation into one coordinated workflow.
 
-The platform combines:
+The platform brings together:
 
 - Four specialized AI agents.
-- Persistent SQLite-based customer history and shared knowledge.
+- SQLite-based customer history and shared knowledge.
 - OpenRouter and LiteLLM for LLM integration.
 - Meko MCP integration for external knowledge context.
-- Human approval and rejection of pending resolutions.
-- A React dashboard for support operations and analytics.
+- Human approval and rejection of proposed resolutions.
+- A React-based dashboard for support operations and analytics.
 
 ---
 
 ## 🏗️ System Architecture
+
+The platform follows a multi-agent architecture in which each agent has a specialized responsibility.
 
 ```mermaid
 flowchart TD
@@ -83,7 +87,7 @@ flowchart TD
     C <--> D[("SQLite Database<br/>Customer History & Shared Knowledge")]
     C <--> M["Meko MCP<br/>External Knowledge Context"]
 
-    D --> E["Resolution Agent"]
+    C --> E["Resolution Agent"]
     M --> E
 
     E --> F["Review Agent"]
@@ -96,18 +100,16 @@ flowchart TD
 
     I --> K["Local Shared Knowledge"]
     K --> C
-
-    I -.-> L["Meko Knowledge Sync<br/>When Configured"]
 ```
 
 ### 🧠 The Four AI Agents
 
-| Agent            | Responsibility                                                                      |
-| ---------------- | ----------------------------------------------------------------------------------- |
-| Customer Agent   | Understands customer queries and identifies relevant issue details.                 |
-| Memory Agent     | Retrieves customer history, local shared knowledge, and available external context. |
-| Resolution Agent | Generates practical support resolutions or requests missing information.            |
-| Review Agent     | Evaluates response accuracy, completeness, safety, clarity, and professionalism.    |
+| Agent | Responsibility |
+|---|---|
+| **Customer Agent** | Understands customer queries and identifies relevant issue details. |
+| **Memory Agent** | Retrieves customer history, local shared knowledge, and available external context. |
+| **Resolution Agent** | Generates practical support resolutions or requests missing information. |
+| **Review Agent** | Evaluates response accuracy, completeness, safety, clarity, and professionalism. |
 
 ---
 
@@ -131,7 +133,7 @@ flowchart TD
 2. The Customer Agent analyzes the issue.
 3. The Memory Agent retrieves relevant customer history and available knowledge.
 4. The Resolution Agent generates a proposed resolution.
-5. The Review Agent evaluates the generated response.
+5. The Review Agent evaluates the response.
 6. A support ticket is created for review.
 7. A human reviewer approves or rejects the proposed resolution.
 8. Approved resolutions can be retained in local shared knowledge.
@@ -142,43 +144,33 @@ flowchart TD
 ## ✨ Key Features
 
 ### 1. 🧠 Multi-Agent AI Collaboration
-
-Four specialized agents work together to understand, investigate, resolve, and review customer issues.
+Four specialized agents collaborate to understand, investigate, resolve, and review customer issues.
 
 ### 2. 💾 Shared Knowledge Memory
-
 Approved resolutions can be stored in SQLite and retrieved during future support interactions.
 
 ### 3. 👤 Customer History
-
 Maintains customer-specific support history to provide additional context when resolving issues.
 
 ### 4. 🛡️ Human-in-the-Loop Review
-
 Support reviewers can approve or reject AI-generated resolutions before they become trusted local knowledge.
 
 ### 5. 🎫 Ticket Management
-
 View support tickets, customer information, issue descriptions, priorities, and review statuses.
 
 ### 6. 🔁 Repeat-Issue Tracking
-
 Tracks recurring support issues to help identify repeated customer problems.
 
 ### 7. 📊 Support Analytics
-
 Provides visibility into ticket activity, approved tickets, repeat issues, and response-time metrics.
 
 ### 8. 🌐 Meko MCP Integration
-
 Connects the Memory Agent to available external knowledge context through Meko MCP.
 
 ### 9. 🔄 Knowledge Synchronization
-
 Provides synchronization status monitoring and retry functionality for supported Meko workflows.
 
 ### 10. ⚙️ Support Workspace Settings
-
 Includes profile settings, notification preferences, AI response review preferences, and appearance-related settings.
 
 ---
@@ -189,35 +181,31 @@ Explore the SupportMind AI workspace and its customer support operations.
 
 ### 01. Overview Dashboard
 
-\<p align="center">   \<img src="docs/overview.png" alt="SupportMind AI Overview Dashboard" width="100%"> \</p>
+![SupportMind AI Overview Dashboard](docs/overview.png)
 
 The overview dashboard provides a central view of support activity, ticket statistics, recurring issues, response-time metrics, and the four-agent network.
 
 ### 02. AI Support Chat
 
-\<p align="center">   \<img src="docs/ai-support-chat.png" alt="SupportMind AI Chat and Agent Workflow" width="100%"> \</p>
+![SupportMind AI Chat and Agent Workflow](docs/ai-support-chat.png)
 
 Interact with the coordinated AI support system and observe how the four agents contribute to a reviewed response.
 
 ### 03. Ticket Management
 
-\<p align="center">
-&#x20; \<img src="docs/tickets.png" alt="SupportMind AI Ticket Management" width="100%">
-\</p>
+![SupportMind AI Ticket Management](docs/tickets.png)
 
 Review support tickets, monitor their status, and approve or reject pending AI-generated resolutions.
 
 ### 04. Analytics Dashboard
 
-\<p align="center">   \<img src="docs/analytics.png" alt="SupportMind AI Analytics Dashboard" width="100%"> \</p>
+![SupportMind AI Analytics Dashboard](docs/analytics.png)
 
 Monitor ticket statistics, approved resolutions, recurring issues, response-time metrics, and agent workflow status.
 
 ### 05. Workspace Settings
 
-\<p align="center">
-&#x20; \<img src="docs/settings.png" alt="SupportMind AI Workspace Settings" width="100%">
-\</p>
+![SupportMind AI Workspace Settings](docs/settings.png)
 
 Manage profile information, notifications, AI response review preferences, and workspace settings.
 
@@ -225,18 +213,18 @@ Manage profile information, notifications, AI response review preferences, and w
 
 ## 🛠️ Technology Stack
 
-| Category             | Technologies                       |
-| -------------------- | ---------------------------------- |
-| Programming Language | Python, JavaScript                 |
-| Backend Framework    | FastAPI                            |
-| Frontend Framework   | React                              |
-| Frontend Tooling     | Vite                               |
-| Agent Framework      | Google Agent Development Kit (ADK) |
-| LLM Integration      | LiteLLM, OpenRouter                |
-| Agent Communication  | Model Context Protocol (MCP)       |
-| External Knowledge   | Meko MCP                           |
-| Database             | SQLite                             |
-| API Architecture     | REST API                           |
+| Category | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript |
+| Backend Framework | FastAPI |
+| Frontend Framework | React |
+| Frontend Tooling | Vite |
+| Agent Framework | Google Agent Development Kit (ADK) |
+| LLM Integration | LiteLLM, OpenRouter |
+| Agent Communication | Model Context Protocol (MCP) |
+| External Knowledge | Meko MCP |
+| Database | SQLite |
+| API Architecture | REST API |
 
 ---
 
@@ -257,8 +245,7 @@ SupportMind-AI/
 │   │   └── meko_publisher.py
 │   │
 │   ├── main.py
-│   ├── requirements.txt
-│   └── test files
+│   └── requirements.txt
 │
 ├── frontend/
 │   ├── public/
@@ -272,12 +259,11 @@ SupportMind-AI/
 │   └── vite.config.js
 │
 ├── docs/
-│   └── screenshots/
-│       ├── overview.png
-│       ├── ai-support-chat.png
-│       ├── tickets.png
-│       ├── analytics.png
-│       └── settings.png
+│   ├── overview.png
+│   ├── ai-support-chat.png
+│   ├── tickets.png
+│   ├── analytics.png
+│   └── settings.png
 │
 └── .gitignore
 ```
@@ -366,7 +352,7 @@ Frontend: `http://localhost:5173`
 
 ## 🧪 Testing & Validation
 
-The project includes testing and validation of key workflows such as:
+Key workflows to validate include:
 
 - Multi-agent support request processing.
 - Customer history retrieval.
@@ -410,14 +396,6 @@ These limitations represent opportunities for future engineering improvements.
 
 ---
 
-## 🎬 Project Demo
-
-\<p align="center">   \<a href="[https://youtu.be/R-caZrOiK9U](https://youtu.be/R-caZrOiK9U)">     \<img src="[https://img.youtube.com/vi/R-caZrOiK9U/maxresdefault.jpg](https://img.youtube.com/vi/R-caZrOiK9U/maxresdefault.jpg)" alt="Watch SupportMind AI Full Demo" width="90%">   \</a> \</p>
-
-\<p align="center">   \<a href="[https://youtu.be/R-caZrOiK9U](https://youtu.be/R-caZrOiK9U)">     \<b>▶ Watch the Complete SupportMind AI Demo on YouTube\</b>   \</a> \</p>
-
----
-
 ## 👨‍💻 About the Developer
 
 **Arish Islam**
@@ -429,8 +407,14 @@ Interested in building practical AI applications, intelligent automation systems
 - GitHub: [@arish096](https://github.com/arish096)
 - Project: [SupportMind AI](https://github.com/arish096/SupportMind-AI)
 - Demo: [Watch on YouTube](https://youtu.be/R-caZrOiK9U)
-- Email: [arishislam096@gmail.com](mailto\:arishislam096@gmail.com)
+- Email: [arishislam096@gmail.com](mailto:arishislam096@gmail.com)
 
 ---
 
-\<p align="center">   \<b>SupportMind AI — Never Solve It Twice.\</b>   \<br>   Built with curiosity, experimentation, and a passion for practical AI.   \<br>\<br>   ⭐ If you find this project interesting, consider starring the repository! \</p>
+<p align="center">
+  <strong>SupportMind AI — Never Solve It Twice.</strong>
+  <br>
+  Built with curiosity, experimentation, and a passion for practical AI.
+  <br><br>
+  ⭐ If you find this project interesting, consider starring the repository!
+</p>
