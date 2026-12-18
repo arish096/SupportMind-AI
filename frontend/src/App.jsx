@@ -13,6 +13,9 @@ import {
 } from "recharts";
 import "./App.css";
 
+// Uses the deployed backend URL in production and localhost during local development.
+const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/+$/, "");
+
 const chartData = [
   { day: "Mon", tickets: 32, resolved: 24 },
   { day: "Tue", tickets: 45, resolved: 35 },
@@ -60,12 +63,11 @@ const [settingsSaved, setSettingsSaved] = useState(false);
   async function refreshDashboardData() {
     setDataLoading(true);
     setApiError("");
-    try {
-      const [ticketResponse, analyticsResponse] = await Promise.all([
-        fetch("http://127.0.0.1:8000/tickets"),
-        fetch("http://127.0.0.1:8000/analytics"),
-      ]);
-
+   try {
+  const [ticketResponse, analyticsResponse] = await Promise.all([
+    fetch(`${API_URL}/tickets`),
+    fetch(`${API_URL}/analytics`),
+  ]);
       if (!ticketResponse.ok) throw new Error("Could not load tickets.");
       if (!analyticsResponse.ok) throw new Error("Could not load analytics.");
 
@@ -88,7 +90,7 @@ const [settingsSaved, setSettingsSaved] = useState(false);
   async function reviewTicket(ticketId, approved) {
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/tickets/${ticketId}/review`,
+        `${API_URL}/tickets/${ticketId}/review`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -129,7 +131,7 @@ function updateSetting(key, value) {
     setLoading(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/chat", {
+      const response = await fetch(`${API_URL}/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -149,7 +151,7 @@ function updateSetting(key, value) {
     } catch (error) {
       setChat((prev) => [...prev, {
         role: "assistant",
-        text: `Connection error: ${error.message}. Make sure the backend is running at http://127.0.0.1:8000.`,
+        text: `Connection error: ${error.message}. Check that the backend is running and VITE_API_URL is set correctly.`,
       }]);
     } finally {
       setLoading(false);
